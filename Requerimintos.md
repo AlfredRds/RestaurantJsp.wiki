@@ -1,5 +1,3 @@
-Para entendimiento explicaremos los requerimientos de cada componente.
-
 Servidor de la aplicación 
 * GlasFish server
 
