@@ -18,5 +18,5 @@ Es donde se incorporan los cambios antes de producción es donde se hacen las pr
 1. Generar un pull request con tu cambio y explicando el porque y como funciona
 1. Tu cambio se incorpora a develop y luego pasara a master cuando se genere versión
 
-* se recomienda a partir de un commit estable de develop para que tus cambios puedan ser incorporados. no se aceptaran cambios de branch que parten de master porque complica la incorporación y retrasa versiones finales.
+* Se recomienda a partir de un commit estable de develop para que tus cambios puedan ser incorporados. no se aceptaran cambios de branch que parten de master porque complica la incorporación y retrasa versiones finales.
 
